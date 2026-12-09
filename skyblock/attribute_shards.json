@@ -1701,6 +1701,15 @@
             ],
             "misc_id": "L49"
         },
+        "fragment_extract": {
+            "shard_name": "Packmaster",
+            "ability_name": "Fragment Extract",
+            "bazaar_id": "SHARD_PACKMASTER",
+            "alignment": "Combat",
+            "rarity": "LEGENDARY",
+            "family": [],
+            "misc_id": "L51"
+        },
         "flora": {
             "shard_name": "Flora",
             "ability_name": "Unique Bonus",

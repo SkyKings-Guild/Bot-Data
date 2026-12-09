@@ -171,7 +171,7 @@
     },
     "bait_ring": {
         "rarity": "rare",
-        "upgrade": "spiked_atrocity",
+        "upgrade": "bait_artifact",
         "name": "Bait Ring"
     },
     "spiked_atrocity": {
@@ -355,8 +355,8 @@
         "name": "Spider Artifact"
     },
     "fish_affinity_talisman": {
-        "rarity": "rare",
-        "upgrade": null,
+        "rarity": "common",
+        "upgrade": "fish_affinity_ring",
         "name": "Fish Affinity Talisman"
     },
     "wolf_talisman": {
@@ -366,7 +366,7 @@
     },
     "wolf_ring": {
         "rarity": "rare",
-        "upgrade": null,
+        "upgrade": "wolf_artifact",
         "name": "Wolf Ring"
     },
     "tarantula_talisman": {
@@ -708,12 +708,12 @@
     "hunter_talisman": {
         "rarity": "uncommon",
         "upgrade": "hunter_ring",
-        "name": "Hunter Talisman"
+        "name": "Ethologist Talisman"
     },
     "hunter_ring": {
         "rarity": "rare",
         "upgrade": null,
-        "name": "Hunter Ring"
+        "name": "Ethologist Ring"
     },
     "soulflow_pile": {
         "rarity": "uncommon",
@@ -1776,17 +1776,17 @@
     "copper_ring": {
         "rarity": "uncommon",
         "upgrade": "copper_artifact",
-        "name": "Copper Ring"
+        "name": "Brass Ring"
     },
     "copper_artifact": {
         "rarity": "rare",
         "upgrade": null,
-        "name": "Copper Artifact"
+        "name": "Brass Artifact"
     },
     "copper_talisman": {
         "rarity": "common",
         "upgrade": "copper_ring",
-        "name": "Copper Talisman"
+        "name": "Brass Talisman"
     },
     "bioanalysis_talisman": {
         "rarity": "common",
@@ -2235,5 +2235,110 @@
         "rarity": "common",
         "upgrade": null,
         "name": "Personal Mining Compactor 4000"
+    },
+    "bait_artifact": {
+        "rarity": "epic",
+        "upgrade": null,
+        "name": "Bait Artifact"
+    },
+    "bait_talisman": {
+        "rarity": "uncommon",
+        "upgrade": "bait_ring",
+        "name": "Bait Talisman"
+    },
+    "spiked_talisman": {
+        "rarity": "uncommon",
+        "upgrade": "spiked_ring",
+        "name": "Spiked Talisman"
+    },
+    "spiked_ring": {
+        "rarity": "rare",
+        "upgrade": "spiked_atrocity",
+        "name": "Spiked Ring"
+    },
+    "weathered_pocket_lightning_rod": {
+        "rarity": "rare",
+        "upgrade": "oxidized_pocket_lightning_rod",
+        "name": "Weathered Pocket Lightning Rod"
+    },
+    "emerald_talisman": {
+        "rarity": "common",
+        "upgrade": "emerald_ring",
+        "name": "Emerald Talisman"
+    },
+    "smelting_talisman": {
+        "rarity": "common",
+        "upgrade": null,
+        "name": "Smelting Talisman"
+    },
+    "exposed_pocket_lightning_rod": {
+        "rarity": "uncommon",
+        "upgrade": "weathered_pocket_lightning_rod",
+        "name": "Exposed Pocket Lightning Rod"
+    },
+    "experience_ring": {
+        "rarity": "rare",
+        "upgrade": "experience_artifact",
+        "name": "Experience Ring"
+    },
+    "pocket_lightning_rod": {
+        "rarity": "common",
+        "upgrade": "exposed_pocket_lightning_rod",
+        "name": "Pocket Lightning Rod"
+    },
+    "four_leaf_clover": {
+        "rarity": "legendary",
+        "upgrade": null,
+        "name": "Four-leaf Clover"
+    },
+    "wolf_artifact": {
+        "rarity": "epic",
+        "upgrade": null,
+        "name": "Wolf Artifact"
+    },
+    "autostep_talisman": {
+        "rarity": "common",
+        "upgrade": null,
+        "name": "Autostep Talisman"
+    },
+    "oxidized_pocket_lightning_rod": {
+        "rarity": "epic",
+        "upgrade": null,
+        "name": "Oxidized Pocket Lightning Rod"
+    },
+    "haste_talisman": {
+        "rarity": "uncommon",
+        "upgrade": "haste_ring",
+        "name": "Haste Talisman"
+    },
+    "ethologist_artifact": {
+        "rarity": "epic",
+        "upgrade": null,
+        "name": "Ethologist Artifact"
+    },
+    "slayent_ring": {
+        "rarity": "epic",
+        "upgrade": null,
+        "name": "Slayen't Ring"
+    },
+    "fish_affinity_ring": {
+        "rarity": "uncommon",
+        "upgrade": "fish_affinity_artifact",
+        "name": "Fish Affinity Ring"
+    },
+    "fish_affinity_relic": {
+        "rarity": "epic",
+        "upgrade": "fish_affinity_heirloom",
+        "name": "Fish Affinity Relic"
+    },
+    "fish_affinity_heirloom": {
+        "rarity": "legendary",
+        "upgrade": null,
+        "name": "Fish Affinity Heirloom"
+    },
+    "fish_affinity_artifact": {
+        "rarity": "rare",
+        "upgrade": "fish_affinity_relic",
+        "name": "Fish Affinity Artifact"
     }
 }

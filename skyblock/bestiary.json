@@ -1350,6 +1350,15 @@
                     "mob_ids": [
                         "soul_of_the_alpha_55"
                     ]
+                },
+                "Wild Spirit": {
+                    "name": "Wild Spirit",
+                    "cap": 4000,
+                    "bracket": 3,
+                    "max_tier": 15,
+                    "mob_ids": [
+                        "wild_spirit_51"
+                    ]
                 }
             }
         },
@@ -1554,6 +1563,24 @@
                     "max_tier": 4,
                     "mob_ids": [
                         "phanpyre_10"
+                    ]
+                },
+                "Poochtergeist": {
+                    "name": "Poochtergeist",
+                    "cap": 1000,
+                    "bracket": 4,
+                    "max_tier": 15,
+                    "mob_ids": [
+                        "poochtergeist_160"
+                    ]
+                },
+                "Restless Spirit": {
+                    "name": "Restless Spirit",
+                    "cap": 4000,
+                    "bracket": 3,
+                    "max_tier": 15,
+                    "mob_ids": [
+                        "restless_spirit_120"
                     ]
                 },
                 "Salmon": {
