@@ -1050,8 +1050,8 @@
                         "diamond_zombie_20"
                     ]
                 },
-                "Redstone Pigman": {
-                    "name": "Redstone Pigman",
+                "Redstone Piglin": {
+                    "name": "Redstone Piglin",
                     "cap": 200,
                     "bracket": 1,
                     "max_tier": 5,
@@ -1324,22 +1324,15 @@
             "id": "foraging_1",
             "name": "The Park",
             "mobs": {
-                "Howling Spirit": {
-                    "name": "Howling Spirit",
+                "Park Spirits": {
+                    "name": "Park Spirits",
                     "cap": 4000,
                     "bracket": 3,
                     "max_tier": 15,
                     "mob_ids": [
-                        "howling_spirit_35"
-                    ]
-                },
-                "Pack Spirit": {
-                    "name": "Pack Spirit",
-                    "cap": 4000,
-                    "bracket": 3,
-                    "max_tier": 15,
-                    "mob_ids": [
-                        "pack_spirit_30"
+                        "howling_spirit_35",
+                        "pack_spirit_30",
+                        "wild_spirit_40"
                     ]
                 },
                 "Soul of the Alpha": {
@@ -1349,15 +1342,6 @@
                     "max_tier": 15,
                     "mob_ids": [
                         "soul_of_the_alpha_55"
-                    ]
-                },
-                "Wild Spirit": {
-                    "name": "Wild Spirit",
-                    "cap": 4000,
-                    "bracket": 3,
-                    "max_tier": 15,
-                    "mob_ids": [
-                        "wild_spirit_51"
                     ]
                 }
             }
