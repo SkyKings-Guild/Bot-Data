@@ -1337,8 +1337,8 @@
                 },
                 "Soul of the Alpha": {
                     "name": "Soul of the Alpha",
-                    "cap": 1000,
-                    "bracket": 4,
+                    "cap": 400,
+                    "bracket": 5,
                     "max_tier": 15,
                     "mob_ids": [
                         "soul_of_the_alpha_55"

@@ -354,7 +354,8 @@
         "hotm": 2,
         "time": 3600,
         "ingredients": {
-            "ENCHANTED_MITHRIL": 3
+            "ENCHANTED_MITHRIL": 3,
+            "SPECKLED_NECKLACE": 1
         },
         "count": 1,
         "name": "Mithril Necklace"
@@ -363,7 +364,8 @@
         "hotm": 2,
         "time": 3600,
         "ingredients": {
-            "ENCHANTED_MITHRIL": 3
+            "ENCHANTED_MITHRIL": 3,
+            "SPECKLED_CLOAK": 1
         },
         "count": 1,
         "name": "Mithril Cloak"
@@ -372,7 +374,8 @@
         "hotm": 2,
         "time": 3600,
         "ingredients": {
-            "ENCHANTED_MITHRIL": 3
+            "ENCHANTED_MITHRIL": 3,
+            "SPECKLED_BELT": 1
         },
         "count": 1,
         "name": "Mithril Belt"
@@ -381,7 +384,8 @@
         "hotm": 2,
         "time": 3600,
         "ingredients": {
-            "ENCHANTED_MITHRIL": 3
+            "ENCHANTED_MITHRIL": 3,
+            "SPECKLED_GAUNTLET": 1
         },
         "count": 1,
         "name": "Mithril Gauntlet"
