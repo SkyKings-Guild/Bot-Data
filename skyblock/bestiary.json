@@ -1551,11 +1551,11 @@
                 },
                 "Poochtergeist": {
                     "name": "Poochtergeist",
-                    "cap": 1000,
-                    "bracket": 4,
+                    "cap": 400,
+                    "bracket": 5,
                     "max_tier": 15,
                     "mob_ids": [
-                        "poochtergeist_160"
+                        "poochtergeist_120"
                     ]
                 },
                 "Restless Spirit": {
